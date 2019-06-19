@@ -1,5 +1,3 @@
-# **ABS compound CaCO3: The right definition, properties and applications**
-
 ABS **[compound CaCO3](https://europlas.com.vn/caco3-filler-influencial-pp-co-polymer/)** is one of the best product lines that EuP provides to customers, especially who are manufacturers of plastic products and details. So what is the advantage of ABS **compound CaCO3** that other plastic compound do not have? Let's find out through the article below.
 
 ## **What is ABS compound CaCO3? The accurate definition of ABS plastic**
